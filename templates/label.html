@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        <h1>WAREHOUSE</h1>
+        <img src="{{ url_for('static', filename = 'kostki.png')}}">
+        <form method="POST">
+            <label>Element name</label>
+            <input name="element"></input>
+            <input type="submit"/>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+    <body>
+        {% if przedmioty %}
+        <h1>WAREHOUSE</h1>  
+        <img src="{{ url_for('static', filename = 'kostki.png')}}">
+        <ul>
+            {% for i in przedmioty %}
+            <li>{{ i }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+    </body>
+</html>
